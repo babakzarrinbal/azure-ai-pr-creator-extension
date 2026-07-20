@@ -1,13 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
-  chrome.storage.local.get(
-    ["geminiKey", "azurePat", "geminiModel", "geminiCallThreshold"],
-    ({ geminiKey, azurePat, geminiModel,geminiCallThreshold }) => {
-      if (geminiKey) document.getElementById("geminiKey").value = geminiKey;
-      document.getElementById("geminiModel").value = geminiModel || "gemini-1.5-flash";
-      document.getElementById("geminiCallThreshold").value = geminiCallThreshold || 7;
-      if (azurePat) document.getElementById("azurePat").value = azurePat;
-    }
-  );
+
 
   document.getElementById("saveKeys").addEventListener("click", () => {
     const geminiKey = document.getElementById("geminiKey").value;
